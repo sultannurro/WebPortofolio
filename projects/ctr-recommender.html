@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTR Prediction Recommender System — Sultan Nurrochman</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-text">Sultan<span class="logo-accent">.</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                <li><a href="../index.html#about" class="nav-link">About</a></li>
+                <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="../index.html#expertise" class="nav-link">Expertise</a></li>
+                <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="../assets/docs/MUHAMMAD SULTAN NURROCHMAN_CV - MagangHub Kemnaker.pdf" class="nav-btn" target="_blank">Download CV</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon" id="themeIcon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="project-hero-grid">
+                <div class="project-hero-image-col">
+                    <a href="../index.html#projects" class="back-link">
+                        <i class="fas fa-arrow-left"></i> Back to Projects
+                    </a>
+                    <div class="hero-image-wrapper">
+                        <img src="../assets/images/projects/ctr-rec/ctr-rec-hero.png" alt="CTR Recommender System Overview">
+                    </div>
+                </div>
+                <div class="project-hero-content" data-animate="fade-up">
+                    <h1 class="project-hero-title">CTR Prediction<br>Recommender System</h1>
+                <div class="project-hero-meta">
+                    <div class="meta-item">
+                        <i class="fas fa-calendar"></i>
+                        <span>2025</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-layer-group"></i>
+                        <span>Deep Learning</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-code"></i>
+                        <span>Python / Jupyter Notebook</span>
+                    </div>
+                </div>
+                <div class="project-hero-tags">
+                    <span class="tag">DeepFM</span>
+                    <span class="tag">DIN</span>
+                    <span class="tag">CTR Prediction</span>
+                    <span class="tag">Recommender System</span>
+                    <span class="tag">Taobao Dataset</span>
+                </div>
+                <p class="project-hero-desc">
+                    Built a Click-Through Rate (CTR) prediction system using the Taobao advertising dataset. 
+                    The project explores and compares deep learning architectures including DeepFM and 
+                    Deep Interest Network (DIN) with both PReLU and Dice activation functions for 
+                    personalized ad recommendations.
+                </p>
+                <div class="project-hero-links">
+                    <a href="https://github.com/sultannurro/Recommender-System-CTR" target="_blank" class="btn btn-white">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <!-- Overview -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Project Overview</h2>
+                <p>
+                    Click-Through Rate (CTR) prediction is a fundamental task in computational advertising 
+                    and recommender systems. This project leverages publicly available datasets from Taobao, 
+                    one of the world's largest e-commerce platforms, to build and evaluate deep learning 
+                    models for predicting whether a user will click on a given advertisement.
+                </p>
+                <p>
+                    The project utilizes two main datasets from Kaggle: the Ad Display/Click Data on Taobao.com 
+                    and the UserBehavior dataset, providing rich user interaction and behavioral data for 
+                    building robust recommendation models.
+                </p>
+            </div>
+
+            <!-- Methodology -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Methodology & Models</h2>
+                <p>The project implements and compares several state-of-the-art deep learning architectures:</p>
+                <ul>
+                    <li><strong>Baseline Models:</strong> Traditional machine learning approaches to establish performance benchmarks</li>
+                    <li><strong>DeepFM:</strong> Combines the power of factorization machines for feature interaction modeling with deep neural networks for high-order feature interactions</li>
+                    <li><strong>DIN with PReLU:</strong> Deep Interest Network using Parametric ReLU activation, designed to capture user interest from historical behavior sequences</li>
+                    <li><strong>DIN with Dice:</strong> Deep Interest Network using the Dice activation function, which adapts to the distribution of input data for more effective interest modeling</li>
+                </ul>
+                <p>
+                    Extensive hyperparameter tuning was performed across all models, with the best parameters 
+                    stored for reproducibility. The project includes comprehensive exploratory data analysis (EDA) 
+                    to understand user behavior patterns and data distributions.
+                </p>
+            </div>
+
+            <!-- EDA Results -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Exploratory Data Analysis</h2>
+                <p>
+                    The EDA phase revealed important insights about user behavior patterns, ad engagement rates, 
+                    and temporal trends in the Taobao dataset. These findings guided the feature engineering 
+                    and model design decisions.
+                </p>
+                <div class="results-gallery">
+                    <div class="gallery-item">
+                        <img src="../assets/images/projects/ctr-rec/eda-ctr-1.png" alt="EDA - User Behavior Distribution">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../assets/images/projects/ctr-rec/eda-ctr-2.png" alt="EDA - Click Rate Analysis">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../assets/images/projects/ctr-rec/eda-ctr-3.png" alt="EDA - Temporal Patterns">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../assets/images/projects/ctr-rec/eda-ctr-4.png" alt="EDA - Feature Distribution">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Results & Performance</h2>
+                <p>
+                    The models were evaluated using standard classification metrics including AUC, accuracy, 
+                    precision, and recall. The comparison demonstrates the effectiveness of attention-based 
+                    architectures in capturing user interest dynamics.
+                </p>
+                <div class="results-gallery single-col">
+                    <div class="gallery-item full-width">
+                        <img src="../assets/images/projects/ctr-rec/result-table-ctr.png" alt="Model Performance Comparison Table">
+                    </div>
+                    <div class="gallery-item full-width">
+                        <img src="../assets/images/projects/ctr-rec/visualization-result.png" alt="Results Visualization">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Takeaways -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Key Takeaways</h2>
+                <ul>
+                    <li>Deep learning architectures outperform traditional baseline models in CTR prediction tasks</li>
+                    <li>Attention mechanisms (DIN) effectively capture the diversity of user interests from behavioral sequences</li>
+                    <li>The choice of activation function (Dice vs PReLU) has measurable impact on model performance</li>
+                    <li>Proper feature engineering and data preprocessing are crucial for recommendation system performance</li>
+                    <li>Comprehensive EDA helps identify key patterns that inform model architecture decisions</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Navigation -->
+    <nav class="project-nav">
+        <div class="container">
+            <div class="project-nav-inner">
+                <div></div>
+                <a href="jasa-raharja.html" class="project-nav-link project-nav-link--next">
+                    <span class="project-nav-label">Next Project <i class="fas fa-arrow-right"></i></span>
+                    <span class="project-nav-title">Jasa Raharja Web Application</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">Sultan<span class="logo-accent">.</span></span>
+                    <p>Data Scientist & Risk Analyst based in Indonesia</p>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#about">About</a>
+                    <a href="../index.html#projects">Projects</a>
+                    <a href="../index.html#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/sultannurro" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/sultannurrochman" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sultan Nurrochman. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

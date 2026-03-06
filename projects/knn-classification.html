@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KNN-Based AI Classification — Sultan Nurrochman</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-text">Sultan<span class="logo-accent">.</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                <li><a href="../index.html#about" class="nav-link">About</a></li>
+                <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="../index.html#expertise" class="nav-link">Expertise</a></li>
+                <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="../assets/docs/MUHAMMAD SULTAN NURROCHMAN_CV - MagangHub Kemnaker.pdf" class="nav-btn" target="_blank">Download CV</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon" id="themeIcon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Image -->
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="project-hero-grid">
+                <div class="project-hero-image-col">
+                    <a href="../index.html#projects" class="back-link">
+                        <i class="fas fa-arrow-left"></i> Back to Projects
+                    </a>
+                    <div class="hero-image-wrapper">
+                        <img src="../assets/images/projects/knn/knn-hero.png" alt="KNN Classification Project">
+                    </div>
+                </div>
+                <div class="project-hero-content" data-animate="fade-up">
+                <h1 class="project-hero-title">KNN-Based AI<br>Classification</h1>
+                <div class="project-hero-meta">
+                    <div class="meta-item">
+                        <i class="fas fa-calendar"></i>
+                        <span>2023</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-layer-group"></i>
+                        <span>Artificial Intelligence</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-code"></i>
+                        <span>Python / Jupyter Notebook</span>
+                    </div>
+                </div>
+                <div class="project-hero-tags">
+                    <span class="tag">KNN</span>
+                    <span class="tag">Classification</span>
+                    <span class="tag">Artificial Intelligence</span>
+                    <span class="tag">Scikit-learn</span>
+                </div>
+                <p class="project-hero-desc">
+                    This final project for the Introduction to Artificial Intelligence course (Pengenalan 
+                    Kecerdasan Buatan) implements the K-Nearest Neighbors (KNN) algorithm for classification 
+                    tasks. The project demonstrates the fundamentals of instance-based learning and explores 
+                    the effectiveness of KNN on real-world classification problems.
+                </p>
+                <div class="project-hero-links">
+                    <a href="https://github.com/sultannurro/TugasBesar_PengenalanKecerdasanBuatan" target="_blank" class="btn btn-white">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <!-- Overview -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Project Overview</h2>
+                <p>
+                    K-Nearest Neighbors (KNN) is one of the most intuitive and fundamental algorithms in 
+                    machine learning and artificial intelligence. This project serves as a comprehensive 
+                    exploration of the KNN algorithm, implementing it from the ground up to solve 
+                    classification problems.
+                </p>
+                <p>
+                    As a capstone project for the Introduction to Artificial Intelligence course, it 
+                    demonstrates both theoretical understanding and practical implementation skills, 
+                    covering data preprocessing, model training, hyperparameter tuning, and performance evaluation.
+                </p>
+            </div>
+
+            <!-- Algorithm Details -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Algorithm & Methodology</h2>
+                <ul>
+                    <li><strong>Distance Metrics:</strong> Implementation of various distance calculations (Euclidean, Manhattan) to measure similarity between data points</li>
+                    <li><strong>K-Value Selection:</strong> Systematic approach to finding the optimal number of neighbors for classification accuracy</li>
+                    <li><strong>Data Preprocessing:</strong> Feature scaling and normalization to ensure fair distance calculations across all features</li>
+                    <li><strong>Cross-Validation:</strong> Robust evaluation using cross-validation techniques to prevent overfitting</li>
+                    <li><strong>Performance Metrics:</strong> Comprehensive evaluation using accuracy, precision, recall, and confusion matrix</li>
+                </ul>
+            </div>
+
+            <!-- Results -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Results & Evaluation</h2>
+                <p>
+                    The KNN classifier was evaluated on its ability to correctly classify data points, 
+                    with detailed analysis of performance across different K values and distance metrics.
+                </p>
+                <div class="results-gallery">
+                    <div class="gallery-item">
+                        <img src="../assets/images/projects/knn/result-knn-1.png" alt="KNN - Classification Results">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../assets/images/projects/knn/result-knn-2.png" alt="KNN - Performance Metrics">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Takeaways -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Key Takeaways</h2>
+                <ul>
+                    <li>KNN is a powerful non-parametric algorithm that requires no explicit training phase</li>
+                    <li>The choice of K value significantly impacts model performance — too small leads to overfitting, too large to underfitting</li>
+                    <li>Feature scaling is critical for distance-based algorithms to ensure fair comparison</li>
+                    <li>Despite its simplicity, KNN can achieve competitive performance on many classification tasks</li>
+                    <li>Understanding foundational algorithms like KNN builds a strong base for advanced AI concepts</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Navigation -->
+    <nav class="project-nav">
+        <div class="container">
+            <div class="project-nav-inner">
+                <a href="bike-sharing.html" class="project-nav-link project-nav-link--prev">
+                    <span class="project-nav-label"><i class="fas fa-arrow-left"></i> Previous Project</span>
+                    <span class="project-nav-title">Bike Sharing Data Analysis</span>
+                </a>
+                <a href="ml-project.html" class="project-nav-link project-nav-link--next">
+                    <span class="project-nav-label">Next Project <i class="fas fa-arrow-right"></i></span>
+                    <span class="project-nav-title">Protein Structure Prediction (CASP)</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">Sultan<span class="logo-accent">.</span></span>
+                    <p>Data Scientist & Risk Analyst based in Indonesia</p>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#about">About</a>
+                    <a href="../index.html#projects">Projects</a>
+                    <a href="../index.html#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/sultannurro" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/sultannurrochman" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sultan Nurrochman. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

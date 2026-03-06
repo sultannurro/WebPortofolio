@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protein Structure Prediction (CASP) — Sultan Nurrochman</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-text">Sultan<span class="logo-accent">.</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                <li><a href="../index.html#about" class="nav-link">About</a></li>
+                <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="../index.html#expertise" class="nav-link">Expertise</a></li>
+                <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="../assets/docs/MUHAMMAD SULTAN NURROCHMAN_CV - MagangHub Kemnaker.pdf" class="nav-btn" target="_blank">Download CV</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon" id="themeIcon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Image -->
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="project-hero-grid">
+                <div class="project-hero-image-col">
+                    <a href="../index.html#projects" class="back-link">
+                        <i class="fas fa-arrow-left"></i> Back to Projects
+                    </a>
+                    <div class="hero-image-wrapper">
+                        <img src="../assets/images/projects/ml-project/ml-project-hero.png" alt="Machine Learning Protein Structure Prediction">
+                    </div>
+                </div>
+                <div class="project-hero-content" data-animate="fade-up">
+                <h1 class="project-hero-title">Protein Structure<br>Prediction (CASP)</h1>
+                <div class="project-hero-meta">
+                    <div class="meta-item">
+                        <i class="fas fa-calendar"></i>
+                        <span>2023</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-layer-group"></i>
+                        <span>Machine Learning</span>
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-code"></i>
+                        <span>Python / Jupyter Notebook</span>
+                    </div>
+                </div>
+                <div class="project-hero-tags">
+                    <span class="tag">Machine Learning</span>
+                    <span class="tag">Regression</span>
+                    <span class="tag">CASP Dataset</span>
+                    <span class="tag">Scikit-learn</span>
+                    <span class="tag">Feature Engineering</span>
+                </div>
+                <p class="project-hero-desc">
+                    A project-based machine learning implementation predicting protein structure properties 
+                    using the CASP (Critical Assessment of protein Structure Prediction) dataset. The project 
+                    explores multiple regression models, compares their performance, and identifies optimal 
+                    approaches for physicochemical property prediction.
+                </p>
+                <div class="project-hero-links">
+                    <a href="https://github.com/sultannurro/MachineLearning_ProjectBased" target="_blank" class="btn btn-white">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <!-- Overview -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Project Overview</h2>
+                <p>
+                    Protein structure prediction is one of the grand challenges in computational biology. 
+                    The CASP (Critical Assessment of protein Structure Prediction) dataset provides 
+                    physicochemical properties of protein tertiary structures that can be used to predict 
+                    the RMSD (Root Mean Square Deviation) — a key metric of structural accuracy.
+                </p>
+                <p>
+                    This project applies various machine learning regression techniques to predict protein 
+                    structural properties, demonstrating the intersection of data science with biological 
+                    research and the power of predictive modeling in scientific domains.
+                </p>
+            </div>
+
+            <!-- Methodology -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Methodology</h2>
+                <ul>
+                    <li><strong>Data Exploration:</strong> Understanding the CASP dataset's features, distributions, and relationships</li>
+                    <li><strong>Feature Engineering:</strong> Selecting and transforming relevant physicochemical features for optimal prediction</li>
+                    <li><strong>Model Implementation:</strong> Training multiple regression models including Linear Regression, Random Forest, and Gradient Boosting</li>
+                    <li><strong>Model Comparison:</strong> Systematic comparison of model performance using RMSE, MAE, and R² metrics</li>
+                    <li><strong>Hyperparameter Tuning:</strong> Optimizing model parameters for improved prediction accuracy</li>
+                </ul>
+            </div>
+
+            <!-- Results -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Results & Analysis</h2>
+                <p>
+                    The models were evaluated on their ability to predict protein structure properties 
+                    accurately. Below are the key results and visualizations from the analysis.
+                </p>
+                <div class="results-gallery">
+                    <div class="gallery-item">
+                        <img src="../assets/images/projects/ml-project/result-ml-1.png" alt="ML - Data Distribution">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../assets/images/projects/ml-project/result-ml-2.png" alt="ML - Feature Correlation">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../assets/images/projects/ml-project/result-ml-3.png" alt="ML - Model Comparison">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../assets/images/projects/ml-project/result-ml-4.png" alt="ML - Prediction Results">
+                    </div>
+                    <div class="gallery-item full-width">
+                        <img src="../assets/images/projects/ml-project/result-ml-5.png" alt="ML - Final Performance">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Takeaways -->
+            <div class="content-section" data-animate="fade-up">
+                <h2>Key Takeaways</h2>
+                <ul>
+                    <li>Machine learning can effectively predict protein structural properties from physicochemical features</li>
+                    <li>Ensemble methods (Random Forest, Gradient Boosting) generally outperform simple linear models for this task</li>
+                    <li>Feature engineering and selection play a crucial role in model performance for scientific datasets</li>
+                    <li>Understanding domain knowledge (protein structure) enhances the quality of machine learning solutions</li>
+                    <li>Project-based learning solidifies theoretical knowledge through hands-on implementation experience</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Navigation -->
+    <nav class="project-nav">
+        <div class="container">
+            <div class="project-nav-inner">
+                <a href="knn-classification.html" class="project-nav-link project-nav-link--prev">
+                    <span class="project-nav-label"><i class="fas fa-arrow-left"></i> Previous Project</span>
+                    <span class="project-nav-title">KNN-Based AI Classification</span>
+                </a>
+                <a href="country-aid.html" class="project-nav-link project-nav-link--next">
+                    <span class="project-nav-label">Next Project <i class="fas fa-arrow-right"></i></span>
+                    <span class="project-nav-title">Country Aid & Development Analysis</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">Sultan<span class="logo-accent">.</span></span>
+                    <p>Data Scientist & Risk Analyst based in Indonesia</p>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html#home">Home</a>
+                    <a href="../index.html#about">About</a>
+                    <a href="../index.html#projects">Projects</a>
+                    <a href="../index.html#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/sultannurro" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/sultannurrochman" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sultan Nurrochman. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
